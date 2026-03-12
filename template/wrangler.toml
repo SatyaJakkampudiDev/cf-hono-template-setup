@@ -1,0 +1,22 @@
+name = "cf-hono-app"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+APP_ENV = "development"
+APP_NAME = "cf-hono-app"
+API_VERSION = "v1"
+BETTER_AUTH_URL = "http://localhost:8787"
+
+# Secrets (set via: wrangler secret put SECRET_NAME)
+# DATABASE_URL
+# BETTER_AUTH_SECRET
+
+[[env.staging.vars]]
+APP_ENV = "staging"
+BETTER_AUTH_URL = "https://staging.yourdomain.com"
+
+[[env.production.vars]]
+APP_ENV = "production"
+BETTER_AUTH_URL = "https://yourdomain.com"

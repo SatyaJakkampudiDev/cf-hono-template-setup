@@ -1,0 +1,7 @@
+{
+  "recommendations": [
+    "biomejs.biome",
+    "cloudflare.cloudflare-workers-bindings",
+    "ms-vscode.vscode-typescript-next"
+  ]
+}

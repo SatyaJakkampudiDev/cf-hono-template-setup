@@ -1,0 +1,21 @@
+# cf-hono-template rules
+
+## Stack
+- Cloudflare Workers + Hono + Drizzle ORM + Neon Postgres + Better Auth + Zod + Ultracite/Biome
+
+## Architecture (layer-first, NOT feature-first)
+- routes/ → handlers/ → services/ → repositories/
+- Each layer only imports from the layer below it
+
+## Hono patterns
+- Always use createFactory<AppEnv>() for handlers
+- Return typed responses via utils/response.util.ts helpers
+
+## Auth
+- createAuth(env) factory — mount at /api/auth/* in app.ts
+- Bring your own auth middleware
+
+## Code style
+- Errors: always throw typed exceptions from src/exceptions/
+- Never use `any` — use `unknown` and narrow
+- Biome handles formatting
