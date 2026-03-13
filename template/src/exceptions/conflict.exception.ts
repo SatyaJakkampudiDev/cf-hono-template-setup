@@ -5,6 +5,7 @@ import { BaseException } from './base.exception'
 
 export class ConflictException extends BaseException {
   constructor(message = APP_MESSAGES.CONFLICT) {
-    super({ message, status: HTTP_STATUS.CONFLICT, errorName: HTTP_PHRASE.CONFLICT })
+    super({
+      message, status: HTTP_STATUS.CONFLICT, errorName: HTTP_PHRASE.CONFLICT })
   }
 }

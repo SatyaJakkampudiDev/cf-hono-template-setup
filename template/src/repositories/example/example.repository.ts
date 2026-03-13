@@ -3,7 +3,7 @@ import type { AppDb } from '../../lib/db'
 // import type { InferSelect } from '../../types/db.types'
 
 // Replace 'examples' with your actual table name from schema
-export class ExampleRepository extends BaseRepository<'examples' as never> {
+export class ExampleRepository extends BaseRepository<never> {
   constructor(db: AppDb) {
     super(db, 'examples' as never)
   }

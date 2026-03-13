@@ -1,16 +1,20 @@
 {
+  "format_on_save": "on",
   "formatter": {
     "external": {
-      "command": "biome",
-      "arguments": ["format", "--write", "--stdin-file-path", "{buffer_path}"]
+      "command": "npx",
+      "arguments": ["biome", "format", "--write", "--stdin-file-path", "{buffer_path}"]
     }
   },
-  "format_on_save": "on",
   "languages": {
     "TypeScript": {
-      "formatter": {
-        "language_server": { "name": "biome" }
-      }
+      "format_on_save": "on"
+    },
+    "JavaScript": {
+      "format_on_save": "on"
+    },
+    "JSON": {
+      "format_on_save": "on"
     }
   }
 }
