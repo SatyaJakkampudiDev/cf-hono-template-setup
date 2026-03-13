@@ -6,12 +6,12 @@
 
 **With Node.js/zx (recommended):**
 ```bash
-npx zx https://raw.githubusercontent.com/SatyaJakkampudiDev/cf-hono-template/main/start.mjs
+npx zx https://raw.githubusercontent.com/SatyaJakkampudiDev/cf-hono-template-setup/main/start.mjs
 ```
 
 **With bash (Unix/macOS/Linux):**
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/SatyaJakkampudiDev/cf-hono-template/main/start.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/SatyaJakkampudiDev/cf-hono-template-setup/main/start.sh)
 ```
 
 Both scripts will:
